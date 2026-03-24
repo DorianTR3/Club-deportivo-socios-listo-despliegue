@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Club Social y Deportivo | Registro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos_globales.css">
+    <link rel="stylesheet" href="css/formulario.css">
+</head>
+<body>
+
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="logo">Club Deportivo</a>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="servicios.html">Disciplinas</a>
+                <a href="formulario.html">Únete</a>
+                <a href="contacto.html">Contacto</a>
+            </nav>
+            <a class="cta-btn" href="formulario.html">Reservar ahora ↗</a>
+        </div>
+    </header>
+
+    <main>
+        <div class="main-container">
+            
+            <div class="info-section">
+                <h1>¿Listo para unirte a la familia de deportistas?</h1>
+                <p>Forma parte de nuestro club y disfruta de instalaciones deportivas, actividades exclusivas y una comunidad que comparte tu pasión por el deporte.</p>
+            </div>
+
+            <div class="form-section">
+                <div class="form-card">
+                    <h2>Registro de Socio</h2>
+                    <!-- dentro de formulario.html: reemplaza el form por esto -->
+                <form id="formSocio" onsubmit="handleSubmit(event)">
+                <div class="input-group">
+                    <label>Nombre completo</label>
+                    <input type="text" id="nombre" placeholder="Ej. Aaron Telles" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Correo electrónico</label>
+                    <input type="email" id="correo" placeholder="tu@correo.com" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Contraseña</label>
+                    <input type="password" id="password" placeholder="Crea tu contraseña" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Tipo de socio</label>
+                    <select id="tipo" required>
+                    <option value="">Selecciona una opción</option>
+                    <option value="accionista">Accionista</option>
+                    <option value="rentista">Rentista</option>
+                    </select>
+                </div>
+
+                <div class="input-group radio-group">
+                    <label>Sexo:</label>
+                    <div class="radio-opciones">
+                    <label><input type="radio" name="sexo" value="Hombre" checked> Hombre</label>
+                    <label><input type="radio" name="sexo" value="Mujer"> Mujer</label>
+                    <label><input type="radio" name="sexo" value="No especificar"> No especificar</label>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>Experiencia deportiva</label>
+                    <textarea id="experiencia" placeholder="Cuéntanos sobre tus deportes favoritos..." required></textarea>
+                </div>
+
+                <div class="input-group check-group">
+                    <input type="checkbox" id="familiar">
+                    <label for="familiar">Deseo adquirir la membresía familiar</label>
+                </div>
+
+                <button type="submit" class="submit-btn">Pagar y Registrar</button>
+                </form>
+
+<script src="script.js"></script>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Club Social y Deportivo © 2026 — Morelia, Michoacán</p>
+        </div>
+    </footer>
+
+</body>
+</html>

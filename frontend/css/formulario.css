@@ -1,0 +1,210 @@
+/* Variables globales ya están definidas en estilos_globales.css */
+
+/* --- FORMULARIO CSS --- */
+
+/* Contenedor principal dividido - AHORA CON EL FONDO */
+.main-container {
+    display: flex;
+    min-height: calc(100vh - 80px); /* Para que no se coma el header */
+    width: 100%;
+    position: relative; /* Para el overlay */
+    
+    /* Imagen de fondo cubriendo TODO */
+    background-image: url("https://images.unsplash.com/photo-1517836357463-d25dfeac3438");
+    background-size: cover;
+    background-position: center;
+}
+
+/* Overlay oscuro para TODO el main-container */
+.main-container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    
+    /* Un tono azul oscuro elegante que oscurece toda la imagen uniformemente */
+    background: rgba(15, 42, 68, 0.75); 
+    z-index: 1; /* Fondo del contenido */
+}
+
+/* Lado izquierdo (Texto de información) - Transparente */
+.info-section {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px;
+    color: white; /* Texto blanco sobre fondo oscuro */
+    
+    /* Sin propiedades de fondo ni overlay aquí */
+    
+    position: relative; /* Para el z-index */
+    z-index: 2; /* Por encima del overlay de fondo */
+}
+
+/* Títulos y párrafos de información (iguales) */
+.info-section h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    font-weight: 800;
+    line-height: 1.1;
+    position: relative; /* Asegurar posicionamiento */
+    z-index: 2;
+}
+
+.info-section p {
+    font-size: 18px;
+    max-width: 450px;
+    line-height: 1.6;
+    opacity: 0.9;
+    position: relative; /* Asegurar posicionamiento */
+    z-index: 2;
+}
+
+/* Lado derecho (Formulario) */
+.form-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    padding: 50px 20px;
+    
+    position: relative; 
+    z-index: 2; 
+}
+
+
+/* Tarjeta blanca del formulario (igual) */
+.form-card {
+    width: 100%;
+    max-width: 450px;
+    background: white; /* Mantenemos fondo blanco */
+    padding: 40px;
+    border-radius: var(--radius-sm);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15); /* Sombra un poco más fuerte sobre fondo oscuro */
+}
+
+.form-card h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: var(--dark, #0f2a44);
+    font-size: 24px;
+}
+
+/* Estilos de los inputs (Claros, iguales) */
+.input-group {
+    margin-bottom: 18px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #444; /* Texto de etiqueta oscuro */
+}
+
+.input-group input[type="text"],
+.input-group input[type="email"],
+.input-group input[type="password"],
+.input-group select,
+.input-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #333;
+    background: #fff; /* Fondo blanco de input */
+    transition: all 0.3s ease;
+    font-family: inherit;
+}
+
+.input-group input:focus,
+.input-group select:focus,
+.input-group textarea:focus {
+    outline: none;
+    border-color: var(--accent, #00b4ff);
+    box-shadow: 0 0 0 3px rgba(0, 180, 255, 0.15);
+}
+
+.input-group textarea {
+    height: 90px;
+    resize: none;
+}
+
+/* Radios y Checkbox (iguales) */
+.radio-group label {
+    display: inline-block;
+    margin-bottom: 0;
+    margin-right: 15px;
+}
+
+.radio-opciones {
+    display: inline-block;
+    font-size: 14px;
+    color: #555;
+}
+
+.radio-opciones input {
+    margin-right: 5px;
+    margin-left: 10px;
+}
+
+.check-group {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.check-group input {
+    margin-right: 10px;
+    width: auto;
+}
+
+.check-group label {
+    margin-bottom: 0;
+    font-size: 13px;
+    font-weight: 500;
+    color: #555;
+}
+
+/* Botón Azul (igual) */
+.submit-btn {
+    margin-top: 25px;
+    width: 100%;
+    padding: 15px;
+    background: var(--dark, #0f2a44);
+    border: none;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    border-radius: 50px;
+    transition: 0.3s;
+    font-size: 15px;
+}
+
+.submit-btn:hover {
+    background: var(--accent, #00b4ff);
+    transform: translateY(-2px);
+}
+
+/* Responsivo para celulares (igual) */
+@media (max-width: 900px) {
+    .main-container {
+        flex-direction: column;
+    }
+    .info-section {
+        padding: 40px 20px;
+        text-align: center;
+    }
+    .info-section p {
+        margin: 0 auto;
+    }
+    .form-section {
+        padding: 40px 15px;
+    }
+}

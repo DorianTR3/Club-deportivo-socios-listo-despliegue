@@ -1,0 +1,89 @@
+/*  VARIABLES Y BASES  */
+:root {
+    --dark: #0f2a44;
+    --accent: #00b4ff;
+    --bg-light: #f8fafd;
+    --text-main: #1a1a1a;
+    --text-muted: #666;
+    --radius-sm: 50px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+    background: white;
+    color: var(--text-main);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 25px;
+}
+
+/* --- HEADER / NAVBAR GLOBAL --- */
+header {
+    background: white;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.logo {
+    color: var(--dark);
+    font-size: 22px;
+    font-weight: 800;
+    text-decoration: none;
+    letter-spacing: -0.5px;
+}
+
+nav a {
+    color: var(--text-muted);
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--dark);
+}
+
+/* Botón de la Navbar */
+.cta-btn {
+    background: var(--dark);
+    color: white;
+    padding: 12px 26px;
+    border-radius: var(--radius-sm);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.cta-btn:hover {
+    background: var(--accent);
+}
+/* --- FOOTER GLOBAL --- */
+footer {
+    background: var(--dark);
+    color: white;
+    padding: 40px 0 30px;
+    margin-top: 40px;    
+    text-align: center;
+}

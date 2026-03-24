@@ -1,0 +1,264 @@
+
+
+/* estilos para las imagenes de los servicios */
+.img-servicio {
+    width: 100%;
+    height: 180px; /* altura fija para que se vean parejitas */
+    object-fit: cover; /* pa que no se deformen ni se aplasten */
+    border-radius: 8px; /* bordes redondines */
+    margin-bottom: 15px;
+}
+
+/* TÍTULOS DE SECCIÓN  */
+#disciplinas h2, #horarios h2 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    text-align: center;
+    margin: 60px 0 30px;
+    color: var(--secondary-color);
+}
+
+/* SECCIÓN DISCIPLINAS */
+#disciplinas .contenedor-flex {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 0 5%;
+}
+
+#disciplinas .tarjeta {
+    background-color: var(--bg-white);
+    border-radius: var(--border-radius);
+    padding: 30px;
+    width: 300px;
+    text-align: left; /* Alineación a la izquierda */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #f1f1f1;
+}
+
+/* :hover Sombra al pasar el mouse */
+#disciplinas .tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+#disciplinas .tarjeta h3 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: var(--secondary-color);
+}
+
+#disciplinas .tarjeta p {
+    font-size: 1rem;
+    color: #666;
+}
+
+/* SECCIÓN HORARIOS Tabla  */
+#horarios {
+    padding: 0 10%;
+    margin-bottom: 80px;
+}
+
+#horarios table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+}
+
+#horarios th, #horarios td {
+    padding: 15px;
+    border-bottom: 1px solid #eaeaea; 
+}
+
+#horarios th {
+    background-color: #fcfcfc;
+    color: var(--primary-color); 
+    font-weight: 600;
+    text-align: left;
+}
+
+/* SECCIÓN INSTALACIONES (4 COLUMNAS HORIZONTALES)*/
+#instalaciones {
+    padding: 0 5%;
+    margin-top: 50px;
+    margin-bottom: 60px;
+}
+
+#instalaciones h2 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 40px;
+    color: var(--secondary-color);
+    text-align: center; 
+}
+
+/* Cuadrícula de 4 columnas */
+.grid-cuatro-columnas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.card-instalacion {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+/* Contenedor de la imagen y el número */
+.card-instalacion .img-container {
+    position: relative;
+    width: 100%;
+    height: 200px; 
+    margin-bottom: 15px;
+}
+
+.card-instalacion .img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 16px; /* Bordes redondeados  */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.card-instalacion:hover .img-container img {
+    transform: scale(1.03); /*zoom al pasar el mouse */
+}
+
+/* Número en la esquina */
+.card-instalacion .img-container .numero {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 1.2rem;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.8);
+    z-index: 2;
+}
+
+.card-instalacion h3 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: var(--secondary-color);
+}
+
+.card-instalacion p {
+    font-size: 0.9rem;
+    color: #555;
+    line-height: 1.5;
+}
+
+/* SECCIÓN SERVICIOS ADICIONALES (GRID ASIMÉTRICO)*/
+#portfolio-servicios {
+    padding: 0 5%;
+    margin-bottom: 80px;
+}
+
+.grid-asimetrico {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    grid-template-rows: 280px 280px;
+    gap: 20px;
+}
+
+/* Bloque de texto */
+.texto-intro {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-right: 20px;
+}
+
+.texto-intro h2 {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 15px;
+    color: var(--secondary-color);
+}
+
+.texto-intro p {
+    font-size: 0.95rem;
+    color: #555;
+}
+
+/* Tarjetas con imagen */
+.card-bento {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.card-bento img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease; /* Efecto suave*/
+}
+
+.card-bento:hover img {
+    transform: scale(1.05);
+}
+
+/* Texto sobre la imagen */
+.overlay-texto {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    color: #ffffff;
+    font-size: 0.9rem;
+    font-weight: 500;
+    text-decoration: underline; 
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.8); 
+}
+
+/*POSICIONAMIENTO EN LA CUADRÍCULA*/
+.alta-izq {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3; 
+}
+
+.corta-arriba {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2; 
+}
+
+.corta-abajo {
+    grid-column: 2 / 3;
+    grid-row: 2 / 3; 
+}
+
+.alta-der {
+    grid-column: 3 / 4;
+    grid-row: 1 / 3; 
+}
+
+
+/* DISEÑO RESPONSIVO (Media Query) */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    #horarios table {
+        font-size: 0.9rem;
+    }
+
+    aside#beneficios {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    aside#beneficios h3 {
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+}
